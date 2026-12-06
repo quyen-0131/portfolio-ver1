@@ -220,3 +220,46 @@
     max-width: 40rem;
   }
 }
+
+/* Method and sample line under each Decision Lab research question. */
+.research-project-copy > p.research-project-method {
+  margin-top: 0.85rem;
+  color: var(--color-foreground);
+  font-family: var(--font-mono-stack);
+  font-size: 0.85rem;
+  line-height: 1.5;
+}
+
+.britcham-stats {
+  margin-top: 2.5rem;
+}
+
+/* Analytics page: toolkit chips, work cards, and the two groups. */
+.analytics-toolkit {
+  margin-top: 1.75rem;
+}
+
+.analytics-group {
+  margin-top: clamp(3rem, 7vw, 5rem);
+}
+
+.analytics-work-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  margin-top: 1.5rem;
+}
+
+.analytics-work-grid h3 {
+  margin-top: 0.75rem;
+}
+
+.analytics-work-link {
+  display: inline-block;
+  margin-top: 1.25rem;
+  font-weight: 700;
+}
+
+@media (max-width: 58rem) {
+  .analytics-work-grid {
+    grid-template-columns: 1fr;
+  }
+}

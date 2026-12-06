@@ -15,21 +15,21 @@ export default function HomePage() {
       <section className="hp-band hp-hero" aria-labelledby="home-title">
         <div className="hp-inner hp-hero-grid">
           <div className="hp-hero-copy">
-            <p className="hp-sticker hp-sticker-tilt">Research &amp; strategy → product</p>
+            <p className="hp-sticker hp-sticker-tilt">Research &amp; analytics → decisions</p>
             <h1 id="home-title">
               Helping people make <mark>clearer</mark> choices.
             </h1>
             <p className="hp-hero-lede">
-              Hello! My name is Quyen, a research and strategy professional moving into product management. I want to
-              dive deeper into human behaviour to build user-facing products that help people understand their choices
-              and take an informed next step.
+              Hello! My name is Quyen. I turn survey, interview, and market data into decisions people can act on. I
+              have led research for higher-education clients at Decision Lab, co-authored a nationwide education report
+              (n = 1,611), and I am now studying data science and analytics at Singapore Management University.
             </p>
             <div className="hp-hero-actions">
-              <Link className="hp-button" href="/personal-projects">
-                Explore personal projects
+              <Link className="hp-button" href="/work/decision-lab">
+                See my research work
               </Link>
-              <Link className="hp-link" href="/about">
-                About my path <span aria-hidden="true">→</span>
+              <Link className="hp-link" href="/analytics">
+                Analytics work <span aria-hidden="true">→</span>
               </Link>
             </div>
           </div>
@@ -77,7 +77,7 @@ export default function HomePage() {
           <div className="collection-links" aria-label="Explore the portfolio">
             <Link className="hp-link" href="/work">Professional work</Link>
             <Link className="hp-link" href="/personal-projects">Personal projects</Link>
-            <Link className="hp-link" href="/class-work">Class work</Link>
+            <Link className="hp-link" href="/analytics">Analytics</Link>
           </div>
         </div>
       </section>

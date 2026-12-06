@@ -42,6 +42,34 @@ export type CaseStudy = {
 
 export const caseStudies: CaseStudy[] = [
   {
+    slug: "decision-lab",
+    category: "professional",
+    title: "Decision Lab",
+    label: "Market and behavioural research · Higher education",
+    teaser:
+      "Survey-led research for higher-education clients, and a co-authored national education report for BritCham Vietnam (n = 1,611).",
+    summary:
+      "Research for higher-education institutions deciding on messaging, recruitment, pricing, and new programmes, using surveys, focus groups, in-depth interviews, and desk research.",
+    people: "Prospective students, parents, and employers, for higher-education clients.",
+    contribution:
+      "I design research instruments, clean and cross-tabulate survey data in R and Excel, and turn the evidence into reports and recommendations. I also co-authored the published BritCham Vietnam education report.",
+    learning:
+      "This work has strengthened how I move from behavioural insight to a clear, usable recommendation—without losing the complexity of people’s context.",
+    themes: ["Survey research", "Data analysis (R, Excel)", "Stakeholder reporting", "Behavioural insight"],
+    href: "/work/decision-lab",
+    tone: "cobalt",
+    valueProposition: {
+      statement: "Evidence an education team can act on, not just a report to file.",
+      problem:
+        "Higher-education institutions had live decisions to make about messaging, recruitment, pricing, and future programmes, without a clear view of how families and employers actually weigh those choices.",
+      solution:
+        "I turned each decision into questions people could answer, spoke with the families and employers living the choice, and connected what I found to a concrete recommendation.",
+      difference:
+        "Rather than a broad survey or a general report, each project started from the decision on the table and ended with a next action the team could take.",
+      labels: { solution: "What I did", difference: "What made it useful" },
+    },
+  },
+  {
     slug: "career-experiment",
     category: "personal",
     title: "The Career Experiment",
@@ -123,34 +151,6 @@ export const caseStudies: CaseStudy[] = [
         "Style DNA starts with the clothes you already reach for. It asks what those pieces do for you and what stops you wearing the rest, then turns your answers into a personal reference to check before the next purchase.",
       difference:
         "Shopping apps and trend lists suggest what to buy next. Style DNA starts with what you already own, and helps you decide whether you need something new at all. It also tells each piece’s story: what it was first made to do and how it has changed in modern wardrobes, so you can appreciate the clothes you already have.",
-    },
-  },
-  {
-    slug: "decision-lab",
-    category: "professional",
-    title: "Decision Lab",
-    label: "Behavioural research and strategy · Confidential",
-    teaser:
-      "Research and strategy work focused on how context, behaviour, and evidence shape practical decisions.",
-    summary:
-      "Education-focused research and consulting work that uses qualitative and quantitative evidence to understand decision-making and inform practical interventions.",
-    people: "Target groups and education partners navigating context-specific behavioural and programme challenges.",
-    contribution:
-      "I design research instruments, analyse findings with stakeholders, and turn evidence into strategic reports and intervention recommendations.",
-    learning:
-      "This work has strengthened how I move from behavioural insight to a clear, usable recommendation—without losing the complexity of people’s context.",
-    themes: ["Research design", "Behavioural insight", "Strategic synthesis"],
-    href: "/work/decision-lab",
-    tone: "cobalt",
-    valueProposition: {
-      statement: "Evidence an education team can act on, not just a report to file.",
-      problem:
-        "An education organisation had live decisions to make about messaging, recruitment, pricing, and future programmes, without a clear view of how families and employers actually weigh those choices.",
-      solution:
-        "I turned each decision into questions people could answer, spoke with the families and employers living the choice, and connected what I found to a concrete recommendation.",
-      difference:
-        "Rather than a broad survey or a general report, each project started from the decision on the table and ended with a next action the team could take.",
-      labels: { solution: "What I did", difference: "What made it useful" },
     },
   },
 ];

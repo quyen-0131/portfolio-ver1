@@ -7,7 +7,7 @@ import { getCaseStudy } from "@/content/case-studies";
 export const metadata: Metadata = {
   title: "Decision Lab",
   description:
-    "Anonymised behavioural research and strategy work for an education organisation, from a live decision to a practical recommendation.",
+    "Survey-led market and behavioural research for higher-education clients, plus the published BritCham Vietnam education report (n = 1,611).",
 };
 
 const projects = [
@@ -16,6 +16,7 @@ const projects = [
     label: "Completed research project",
     visual: "message",
     title: "Message testing before campaign investment",
+    method: "Online survey · n ≈ 300 · cleaned and cross-tabulated in R and Excel",
     question: "Which way of explaining an education offer gives prospective families enough clarity to take a next step?",
     stages: [
       ["Decision context", "Understand what families are weighing and what makes the decision difficult."],
@@ -31,6 +32,7 @@ const projects = [
     label: "Completed research project",
     visual: "tracker",
     title: "A monthly tracker for an evolving decision",
+    method: "Repeated monthly survey · n ≈ 300 per wave · cross-tabs by parent group and decision stage",
     question: "How are external conditions changing the way families think about education, cost, and risk?",
     stages: [
       ["A timely question", "Choose one business decision that needs a current view, rather than a generic survey."],
@@ -46,6 +48,7 @@ const projects = [
     label: "Completed research project",
     visual: "value",
     title: "Testing what makes a premium offer feel worthwhile",
+    method: "Online survey · n ≈ 300 · comparison across parent groups",
     question: "What makes families feel confident paying for education, and what role do recognition and added value play?",
     stages: [
       ["The trade-off", "Frame the decision around the value people need to see before they commit."],
@@ -61,6 +64,7 @@ const projects = [
     label: "Research proposal",
     visual: "pathway",
     title: "Employer validation for future programmes",
+    method: "Proposed design: in-depth interviews, employer survey, and desk research",
     question: "Will employers see proposed academic programmes as credible, relevant, and connected to real entry-level work?",
     stages: [
       ["Programme question", "Identify which programme ideas need stronger evidence before the university launches them."],
@@ -81,12 +85,12 @@ export default function DecisionLabPage() {
           <Link className="case-back" href="/work">
             Work
           </Link>
-          <p className="eyebrow">Behavioural research and strategy · Confidential</p>
+          <p className="eyebrow">Market and behavioural research · Higher education</p>
           <h1 id="decision-lab-title">Research that helps people make a better next decision.</h1>
           <p>
-            At Decision Lab, I led research projects for an education organisation making decisions about messaging,
+            At Decision Lab, I led research projects for higher-education institutions making decisions about messaging,
             recruitment, pricing, and future programmes. The work began with the decision at hand, then built the right
-            evidence to support it.
+            evidence to support it, mostly through surveys of around 300 people, analysed in R and Excel.
           </p>
         </div>
         <figure className="decision-map" aria-labelledby="decision-map-caption">
@@ -123,19 +127,46 @@ export default function DecisionLabPage() {
       <section className="case-at-a-glance" aria-label="Decision Lab work at a glance">
         <div>
           <p>People</p>
-          <strong>Prospective students, parents, and employers in the education ecosystem</strong>
+          <strong>Prospective students, parents, and employers, for higher-education clients</strong>
         </div>
         <div>
           <p>My role</p>
           <strong>Project ownership across framing, research design, analysis, reporting, and client communication</strong>
         </div>
         <div>
-          <p>Confidentiality</p>
-          <strong>All project details are anonymised and reconstructed from my own process</strong>
+          <p>Methods and tools</p>
+          <strong>Online surveys (n ≈ 300 to 1,611), focus groups, in-depth interviews, desk research · R and Excel for cleaning and cross-tabs</strong>
         </div>
       </section>
 
       <ValueProposition study={getCaseStudy("decision-lab")} />
+
+      <section className="case-section" aria-labelledby="britcham-title">
+        <div className="case-section-heading">
+          <p className="eyebrow">Published work · November 2025</p>
+          <h2 id="britcham-title">Vietnam education landscape 2025, for the British Chamber of Commerce Vietnam.</h2>
+        </div>
+        <p className="case-lede">
+          The second edition of BritCham Vietnam&apos;s annual education survey, prepared by Decision Lab. It tracks how
+          parents and students plan education, why enrolment choices are changing, and how families feel about AI in
+          learning. I am one of the report&apos;s credited authors: my part was the report itself, turning the survey
+          results into findings, key takeaways, and implications for schools and universities.
+        </p>
+        <div className="case-at-a-glance britcham-stats" aria-label="BritCham report at a glance">
+          <div>
+            <p>Sample</p>
+            <strong>n = 1,611: 825 parents and 782 students</strong>
+          </div>
+          <div>
+            <p>Coverage</p>
+            <strong>Six cities in Vietnam, online survey, fieldwork in August 2025</strong>
+          </div>
+          <div>
+            <p>Analysis</p>
+            <strong>Year-on-year comparison with 2024, significance testing at 95% confidence, and cuts by school level</strong>
+          </div>
+        </div>
+      </section>
 
       <section className="case-section case-problem" aria-labelledby="decision-lab-approach-title">
         <p className="eyebrow">My approach</p>
@@ -161,7 +192,7 @@ export default function DecisionLabPage() {
       <section className="case-section decision-lab-principles" aria-labelledby="decision-lab-principles-title">
         <div className="case-section-heading">
           <p className="eyebrow">What carried across the projects</p>
-          <h2 id="decision-lab-principles-title">Four principles that now shape how I think about product work.</h2>
+          <h2 id="decision-lab-principles-title">Four principles that now shape how I approach any analysis.</h2>
         </div>
         <ol className="case-flow">
           <li>
@@ -216,6 +247,7 @@ export default function DecisionLabPage() {
                 <div className="research-project-copy">
                   <h3>{project.title}</h3>
                   <p>{project.question}</p>
+                  <p className="research-project-method">{project.method}</p>
                 </div>
                 <div className={`research-project-visual research-project-visual--${project.visual}`} aria-hidden="true">
                   <span />
@@ -245,12 +277,12 @@ export default function DecisionLabPage() {
       </section>
 
       <section className="case-next" aria-labelledby="decision-lab-learning-title">
-        <p className="eyebrow">What I am bringing into product</p>
+        <p className="eyebrow">What I bring to the next team</p>
         <h2 id="decision-lab-learning-title">Good research helps a team act with more care and less guesswork.</h2>
         <p>
-          This work gave me practice in understanding users, framing unclear problems, working with evidence, and
-          communicating a recommendation to stakeholders. I am now applying the same discipline to user-facing product
-          work, where research should inform what gets built, tested, and improved.
+          This work gave me practice in framing unclear business questions, designing surveys, analysing data in R and
+          Excel, and presenting recommendations to stakeholders. It is the same loop behind any regular performance
+          review: track what is changing, explain why, and agree on the next action.
         </p>
       </section>
     </>

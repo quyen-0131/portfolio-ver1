@@ -30,12 +30,12 @@ export default function WorkPage() {
       <section className="collection-intro" aria-labelledby="work-title">
         <h1 id="work-title">Work</h1>
         <p>
-          Research and strategy at Decision Lab, and the professional experience behind my move into product.
+          Research and analytics at Decision Lab, and the experience that came before it.
         </p>
       </section>
 
       <CaseStudyEntries studies={caseStudies.filter((study) => study.category === "professional")} label="Professional work" />
-      <p className="collection-note">Client details are anonymised to respect confidentiality.</p>
+      <p className="collection-note">Client details are anonymised to respect confidentiality, except the published BritCham education report.</p>
 
       <section className="supporting-experience" aria-labelledby="supporting-title">
         <div className="section-heading">

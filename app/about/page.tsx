@@ -19,7 +19,7 @@ function CardIcon({ children }: { children: ReactNode }) {
 export const metadata: Metadata = {
   title: "About",
   description:
-    "How Quyen Nguyen moved from research and strategy into product management, and the approach behind the work.",
+    "Quyen Nguyen's path through research, analytics, and behavioural insight, and the approach behind the work.",
 };
 
 const principles = [
@@ -50,10 +50,12 @@ export default function AboutPage() {
           <JourneyIllustration />
         </IllustrationPlate>
         <p className="eyebrow">About</p>
-        <h1 id="about-title">From research and strategy to user-facing product work.</h1>
+        <h1 id="about-title">Research and analytics that help people decide what to do next.</h1>
         <p>
-          I&apos;m Quyen Nguyen, a research and strategy professional transitioning into product management. I&apos;m most
-          interested in products that help people make clearer decisions when time, money, and access are limited.
+          I&apos;m Quyen Nguyen, a research and analytics professional. I use qualitative and quantitative evidence to
+          understand how people make decisions, especially when time, money, and access are limited, and turn it into
+          recommendations a team can act on. I&apos;m currently studying for a Master of IT in Business (Data Science and
+          Analytics) at Singapore Management University.
         </p>
       </section>
 
@@ -76,9 +78,8 @@ export default function AboutPage() {
               uncertainty about which day-to-day work would be meaningful, effective, and aligned with my values.
             </p>
             <p>
-              That experience is why I am moving into product management: to pair behavioural insight with practical
-              tools that help people explore their options before committing to a path, despite limited time, money, or
-              access.
+              That experience is why I care about evidence. Good research and good data help people and teams see their
+              options clearly before committing to a path, despite limited time, money, or access.
             </p>
           </div>
         </div>
@@ -86,14 +87,14 @@ export default function AboutPage() {
 
       <section className="about-background" aria-labelledby="background-title">
         <p className="eyebrow">Foundation</p>
-        <h2 id="background-title">What I bring to product work.</h2>
+        <h2 id="background-title">What I bring to a team.</h2>
         <div className="background-grid">
           <article>
             <CardIcon><ResearchIcon /></CardIcon>
             <h3>Research and analysis</h3>
             <p>
-              An Economics and Commerce foundation, plus experience designing research, analysing evidence, and turning
-              findings into recommendations.
+              An Economics and Commerce foundation, now extended by a master&apos;s in data science and analytics. I design
+              surveys, clean and cross-tabulate data in R and Excel, and turn findings into recommendations.
             </p>
           </article>
           <article>
@@ -108,8 +109,8 @@ export default function AboutPage() {
             <CardIcon><DeliveryIcon /></CardIcon>
             <h3>Delivery with people</h3>
             <p>
-              I have led programmes, worked with stakeholders, and improved practical delivery—experience I now bring
-              into more deliberate product practice.
+              I have led programmes, presented findings to clients, and improved practical delivery—experience I bring to
+              working with commercial stakeholders.
             </p>
           </article>
         </div>
@@ -199,10 +200,11 @@ export default function AboutPage() {
 
       <section className="about-cta about-split" aria-labelledby="about-cta-title">
         <p className="eyebrow">Now</p>
-        <h2 id="about-cta-title">I&apos;m building toward a career in user-facing product.</h2>
+        <h2 id="about-cta-title">I&apos;m looking for research and analytics roles in Singapore.</h2>
         <p>
-          I&apos;m especially interested in education and entertainment. I want to work on products that make everyday
-          choices feel clearer and less overwhelming.
+          Business analytics, UX research, and behavioural insight: roles where evidence shapes what a team does next. I
+          still build small product prototypes to test how research can turn into tools that make everyday choices feel
+          clearer.
         </p>
         <div className="hero-actions">
           <Link className="button button-primary" href="/work">

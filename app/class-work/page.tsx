@@ -1,8 +1,6 @@
-import type { Metadata } from "next";
-import { ClassWork } from "@/components/work/ClassWork";
+import { permanentRedirect } from "next/navigation";
 
-export const metadata: Metadata = { title: "Class work" };
-
-export default function ClassWorkPage() {
-  return <ClassWork />;
+// Class work now lives on the Analytics page; keep old links working.
+export default function ClassWorkRedirect() {
+  permanentRedirect("/analytics");
 }

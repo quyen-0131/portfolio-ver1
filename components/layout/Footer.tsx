@@ -3,7 +3,7 @@ export function Footer() {
     <footer className="site-footer">
       <div className="page-container footer-content">
         <div className="footer-cta">
-          <p className="footer-kicker">Research &amp; strategy → product</p>
+          <p className="footer-kicker">Research &amp; analytics → decisions</p>
           <p className="footer-title">Let&apos;s talk.</p>
         </div>
         <div className="footer-links">
@@ -23,7 +23,7 @@ export function Footer() {
         </div>
         <p className="footer-signoff">
           <span>Quyen Nguyen</span>
-          <span>Human Insight × Strategy × Product</span>
+          <span>Human Insight × Data × Strategy</span>
         </p>
       </div>
     </footer>

@@ -1,4 +1,34 @@
 import Image from "next/image";
+import Link from "next/link";
+
+const toolkit = [
+  "R",
+  "Excel (pivot tables, cross-tabs)",
+  "SQL (MITB coursework)",
+  "Survey design and analysis",
+  "Hypothesis and significance testing",
+  "Regression",
+  "Predictive modelling",
+];
+
+const workAnalytics = [
+  {
+    eyebrow: "Decision Lab · Published report",
+    title: "Vietnam education landscape 2025",
+    description:
+      "A national survey for BritCham Vietnam (n = 1,611 parents and students across six cities). Year-on-year comparison with 2024, significance testing at 95% confidence, and cuts by school level. I co-authored the report.",
+    href: "/work/decision-lab#britcham-title",
+    cta: "Read about the report",
+  },
+  {
+    eyebrow: "Decision Lab · Client research",
+    title: "Survey research for higher-education clients",
+    description:
+      "Message testing, a monthly tracker, and a premium-offer study, each with around 300 respondents. I cleaned and cross-tabulated the data in R and Excel and turned it into recommendations.",
+    href: "/work/decision-lab",
+    cta: "Read the case study",
+  },
+];
 
 const projects = [
   {
@@ -43,13 +73,42 @@ export function ClassWork() {
   return (
     <section className="class-work" id="class-work" aria-labelledby="class-work-title">
       <div className="collection-intro">
-        <p className="eyebrow">Singapore Management University</p>
-        <h1 id="class-work-title">Class work</h1>
+        <p className="eyebrow">Data and analysis</p>
+        <h1 id="class-work-title">Analytics</h1>
         <p className="class-work-intro">
-          Group projects where I practised working with data, questioning a result, and explaining what someone
-          could actually do with it.
+          Survey analysis from my work at Decision Lab, and statistical modelling from my Master of IT in Business
+          (Data Science and Analytics) at Singapore Management University. In each project I question the result and
+          explain what someone could actually do with it.
         </p>
+        <ul className="theme-list analytics-toolkit" aria-label="Analytics toolkit">
+          {toolkit.map((tool) => <li key={tool}>{tool}</li>)}
+        </ul>
       </div>
+
+      <section className="analytics-group" aria-labelledby="analytics-work-title">
+        <div className="section-heading">
+          <p className="eyebrow">At work</p>
+          <h2 id="analytics-work-title">Survey data for real decisions</h2>
+        </div>
+        <div className="supporting-grid analytics-work-grid">
+          {workAnalytics.map((item) => (
+            <article key={item.title}>
+              <p className="eyebrow">{item.eyebrow}</p>
+              <h3>{item.title}</h3>
+              <p>{item.description}</p>
+              <Link className="analytics-work-link" href={item.href}>
+                {item.cta} <span aria-hidden="true">→</span>
+              </Link>
+            </article>
+          ))}
+        </div>
+      </section>
+
+      <section className="analytics-group" aria-labelledby="analytics-class-title">
+        <div className="section-heading">
+          <p className="eyebrow">Singapore Management University</p>
+          <h2 id="analytics-class-title">Class work</h2>
+        </div>
       <div className="class-work-grid">
         {projects.map((project) => (
           <article className="class-work-card" key={project.id}>
@@ -59,7 +118,7 @@ export function ClassWork() {
             </a>
             <div className="class-work-copy">
               <p className="eyebrow">{project.course}</p>
-              <h2>{project.title}</h2>
+              <h3>{project.title}</h3>
               <p>{project.summary}</p>
               <p className="class-work-takeaway"><strong>The takeaway</strong>{project.takeaway}</p>
               <p className="class-work-credit">{project.contribution}</p>
@@ -71,6 +130,7 @@ export function ClassWork() {
           </article>
         ))}
       </div>
+      </section>
     </section>
   );
 }

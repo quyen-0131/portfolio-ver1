@@ -1,6 +1,6 @@
 import { ImageResponse } from "next/og";
 
-export const alt = "Quyen Nguyen — Helping people make clearer choices. Research, strategy, and product.";
+export const alt = "Quyen Nguyen — Helping people make clearer choices. Research, analytics, and behavioural insight.";
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -12,7 +12,7 @@ export default function OpenGraphImage() {
         <span>Helping people make</span>
         <span style={{ color: "#a33724" }}>clearer choices.</span>
       </div>
-      <div style={{ display: "flex", fontSize: 28 }}>Research · Strategy · Product · Small experiments</div>
+      <div style={{ display: "flex", fontSize: 28 }}>Research · Analytics · Behavioural insight</div>
     </div>,
     size,
   );

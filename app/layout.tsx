@@ -31,7 +31,7 @@ export const metadata: Metadata = {
     template: "%s | Quyen Nguyen",
   },
   description:
-    "The portfolio of Quyen Nguyen, a research and strategy professional transitioning into product management.",
+    "The portfolio of Quyen Nguyen: research, analytics, and behavioural insight that help people and teams make clearer decisions.",
 };
 
 export default function RootLayout({ children }: Readonly<{ children: ReactNode }>) {
