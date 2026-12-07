@@ -263,3 +263,136 @@
     grid-template-columns: 1fr;
   }
 }
+
+/* Style DNA: the closet feature added in the latest iteration. */
+.closet-feature-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  max-width: 52rem;
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+  margin-top: clamp(2rem, 4vw, 3rem);
+}
+
+.closet-feature-layout .case-lede {
+  margin-top: 0;
+}
+
+.closet-steps {
+  display: grid;
+  gap: 1rem;
+  margin: 1.5rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.closet-steps strong {
+  color: var(--color-foreground);
+}
+
+.closet-feature-shot {
+  max-width: 50rem;
+  margin: 0;
+  padding: clamp(0.75rem, 2vw, 1.25rem);
+  border: 2px solid var(--color-ink);
+  border-radius: 0.5rem;
+  background: var(--color-surface);
+}
+
+.closet-feature-shot img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+
+/* Decision Lab: the published BritCham report, with a type-only title card (no report artwork reused). */
+.britcham-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.25fr) minmax(16rem, 0.75fr);
+  gap: clamp(1.5rem, 4vw, 3.5rem);
+  align-items: start;
+  margin-top: clamp(1.5rem, 3vw, 2.5rem);
+}
+
+.britcham-layout .case-lede {
+  margin-top: 0;
+}
+
+.britcham-highlights-label {
+  margin: 2rem 0 0;
+  color: var(--color-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.britcham-highlights {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0.85rem 0 0;
+  padding-left: 1.25rem;
+  color: var(--color-muted);
+  line-height: 1.55;
+}
+
+.britcham-highlights strong {
+  color: var(--color-foreground);
+}
+
+.britcham-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  font-weight: 700;
+}
+
+.report-cover {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  min-height: 22rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  border: 2px solid var(--color-ink);
+  border-radius: 0.5rem;
+  background: var(--color-cobalt, #2b4c8c);
+  color: #fffaf0;
+  box-shadow: 0.5rem 0.5rem 0 var(--color-ink);
+}
+
+.report-cover p {
+  margin: 0;
+}
+
+.report-cover-kicker,
+.report-cover-date {
+  font-family: var(--font-mono-stack);
+  font-size: 0.75rem;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.report-cover-title {
+  margin-top: auto !important;
+  font-size: clamp(1.9rem, 3.4vw, 2.6rem);
+  font-weight: 700;
+  line-height: 1.05;
+}
+
+.report-cover-sub {
+  font-size: 1rem;
+  line-height: 1.4;
+  opacity: 0.9;
+}
+
+.report-cover-date {
+  padding-top: 1rem;
+  border-top: 1px solid #fffaf066;
+}
+
+@media (max-width: 58rem) {
+  .britcham-layout {
+    grid-template-columns: 1fr;
+  }
+}

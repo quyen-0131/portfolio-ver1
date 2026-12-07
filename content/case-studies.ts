@@ -70,6 +70,34 @@ export const caseStudies: CaseStudy[] = [
     },
   },
   {
+    slug: "style-dna",
+    category: "personal",
+    panel: "ink",
+    title: "Style DNA",
+    label: "Independent product prototype · In iteration",
+    teaser:
+      "A wardrobe prototype for anyone who buys clothes that end up unworn: it starts with what you already reach for, and now suggests outfits from the clothes you own.",
+    summary:
+      "A wardrobe prototype for people who buy pieces that end up unworn. It starts with the clothes they reach for and the reasons others stay in the wardrobe, to help them judge whether a new piece will fit how they really dress.",
+    people: "People who buy clothes that go unworn, or often feel they have nothing to wear.",
+    contribution:
+      "I framed the problem, built the prototype independently after a Culture × Tech makeathon, connected curated garment research to a personal wardrobe reflection, and added a closet that suggests outfits from photos of clothes someone owns.",
+    learning:
+      "The design shifted from judging a garment as timeless to asking what it does for the person wearing it. That is a product hypothesis; user validation is still ahead.",
+    themes: ["Product framing", "Prototyping", "Cultural context", "Scope decisions"],
+    href: "/work/style-dna",
+    tone: "mustard",
+    valueProposition: {
+      statement: "Know whether a new piece will actually get worn, before you buy it.",
+      problem:
+        "Many of us have a full wardrobe and still feel we have nothing to wear. A piece looks good in the shop, then doesn't go with anything or doesn't suit how we really dress, and it stays unworn.",
+      solution:
+        "Style DNA starts with the clothes you already reach for. It asks what those pieces do for you and what stops you wearing the rest, then turns your answers into a personal reference to check before the next purchase. A closet lets you photograph what you own and see outfits you can wear today.",
+      difference:
+        "Shopping apps and trend lists suggest what to buy next. Style DNA starts with what you already own, and helps you decide whether you need something new at all. It also tells each piece’s story: what it was first made to do and how it has changed in modern wardrobes, so you can appreciate the clothes you already have.",
+    },
+  },
+  {
     slug: "career-experiment",
     category: "personal",
     title: "The Career Experiment",
@@ -123,34 +151,6 @@ export const caseStudies: CaseStudy[] = [
         "Every phrase is learned inside one everyday situation, such as talking about your weekend. Learners rebuild their own lines, then answer as themselves and get coaching on whether the answer keeps the conversation going.",
       difference:
         "Streak-based apps reward showing up, and chatbots produce French a beginner cannot check. Here every French line is written by a person, there are no streaks or scores, and the AI only judges answers and coaches in English.",
-    },
-  },
-  {
-    slug: "style-dna",
-    category: "personal",
-    panel: "ink",
-    title: "Style DNA",
-    label: "Independent product prototype · In iteration",
-    teaser:
-      "A wardrobe prototype for anyone who buys clothes that end up unworn: it starts with what you already reach for, so you can tell whether the next piece will get worn.",
-    summary:
-      "A wardrobe prototype for people who buy pieces that end up unworn. It starts with the clothes they reach for and the reasons others stay in the wardrobe, to help them judge whether a new piece will fit how they really dress.",
-    people: "People who buy clothes that go unworn, or often feel they have nothing to wear.",
-    contribution:
-      "I framed the problem, built the prototype independently after a Culture × Tech makeathon, and connected curated garment research to a personal wardrobe reflection.",
-    learning:
-      "The design shifted from judging a garment as timeless to asking what it does for the person wearing it. That is a product hypothesis; user validation is still ahead.",
-    themes: ["Product framing", "Prototyping", "Cultural context", "Scope decisions"],
-    href: "/work/style-dna",
-    tone: "mustard",
-    valueProposition: {
-      statement: "Know whether a new piece will actually get worn, before you buy it.",
-      problem:
-        "Many of us have a full wardrobe and still feel we have nothing to wear. A piece looks good in the shop, then doesn't go with anything or doesn't suit how we really dress, and it stays unworn.",
-      solution:
-        "Style DNA starts with the clothes you already reach for. It asks what those pieces do for you and what stops you wearing the rest, then turns your answers into a personal reference to check before the next purchase.",
-      difference:
-        "Shopping apps and trend lists suggest what to buy next. Style DNA starts with what you already own, and helps you decide whether you need something new at all. It also tells each piece’s story: what it was first made to do and how it has changed in modern wardrobes, so you can appreciate the clothes you already have.",
     },
   },
 ];

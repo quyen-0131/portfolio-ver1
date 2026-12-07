@@ -11,7 +11,8 @@ export const metadata: Metadata = {
     "A wardrobe prototype for people who buy clothes that end up unworn: it starts with what you already reach for, so you can tell whether the next piece will get worn.",
 };
 
-const prototypeUrl = "https://style-dna-wardrobe.vercel.app/";
+const prototypeUrl = "https://discovering-your-style-dna.lovable.app/";
+const closetUrl = "https://discovering-your-style-dna.lovable.app/closet";
 
 const walkthrough = [
   {
@@ -50,7 +51,8 @@ export default function StyleDnaPage() {
         </p>
         <p>
           The idea came out of COMMON GROUND, a Culture × Tech makeathon in Singapore. I built the app afterwards
-          as an independent prototype.
+          as an independent prototype. The latest version adds a closet: photograph what you already own and see
+          outfits you can wear today.
         </p>
         <div className="case-hero-actions">
           <a className="button button-prototype" href={prototypeUrl} rel="noreferrer" target="_blank">
@@ -114,12 +116,12 @@ export default function StyleDnaPage() {
       <section className="case-section prototype-showcase" id="walkthrough" aria-labelledby="walkthrough-title">
         <div className="case-section-heading">
           <p className="eyebrow">The current prototype</p>
-          <h2 id="walkthrough-title">Two ways in: reflect on your wardrobe, or explore a piece.</h2>
+          <h2 id="walkthrough-title">Three ways in: reflect, explore a piece, or shop your own closet.</h2>
         </div>
         <p className="case-lede">
           The Style DNA flow moves from often-worn pieces to their purpose, rarely-worn pieces, the barriers to
-          wearing them, and a personal card. Explore is also available on its own; a visitor does not have to
-          finish the reflection first.
+          wearing them, and a personal card. Explore and the closet are also available on their own; a visitor does
+          not have to finish the reflection first.
         </p>
         <div className="prototype-gallery">
           {walkthrough.map((step) => (
@@ -133,6 +135,48 @@ export default function StyleDnaPage() {
           An illustrated walkthrough using artwork from the prototype. You can also{" "}
           <a href={prototypeUrl} rel="noreferrer" target="_blank">try the live prototype</a>.
         </p>
+      </section>
+
+      <section className="case-section closet-feature" aria-labelledby="closet-title">
+        <div className="case-section-heading">
+          <p className="eyebrow">New in this iteration</p>
+          <h2 id="closet-title">Shop your own closet before you shop.</h2>
+        </div>
+        <div className="closet-feature-layout">
+          <div>
+            <p className="case-lede">
+              The closet turns the core idea into something practical: start from clothes someone already owns and
+              show what they can wear today, with no shopping needed.
+            </p>
+            <ol className="closet-steps">
+              <li>
+                <strong>Snap a piece.</strong> Add clothes one photo at a time. The app suggests the piece type and
+                colour, and the person confirms or corrects it before it is saved.
+              </li>
+              <li>
+                <strong>See what works together.</strong> With two or more pieces, the closet pairs them and adds a
+                short styling tip, such as how to balance a wide trouser leg.
+              </li>
+              <li>
+                <strong>Finish the look from what you own.</strong> Each outfit gets three ways to wear it (easy day,
+                polished, going out), framed as ideas rather than a shopping list. Every accessory comes with a looser
+                alternative, such as &ldquo;or any plain belt&rdquo;, so a close match already in the wardrobe counts.
+              </li>
+            </ol>
+            <p className="case-note">
+              Test pieces shown in the screenshot.{" "}
+              <a href={closetUrl} rel="noreferrer" target="_blank">Try the closet</a>.
+            </p>
+          </div>
+          <figure className="closet-feature-shot">
+            <Image
+              src="/images/style-dna/closet-outfit-ideas.png"
+              alt="Style DNA closet: a navy tee and beige linen trousers paired as an outfit, with three ways to finish the look using accessories, each with a looser alternative."
+              width={756}
+              height={394}
+            />
+          </figure>
+        </div>
       </section>
 
       <section className="case-section case-role-patterns" aria-labelledby="decision-title">
@@ -202,9 +246,10 @@ export default function StyleDnaPage() {
           yet demonstrate less buying or greater sustainability.
         </p>
         <p>
-          <strong>The next build.</strong> Deepen the style analysis so the card can spot patterns across the pieces
-          someone wears most, such as shape, fabric, colour and occasion. Then use those patterns to show which pieces
-          and accessories suit their style. A broader garment collection comes after that.
+          <strong>The next build.</strong> The closet now suggests outfits and accessories from what someone owns.
+          Next, deepen the style analysis so the card can spot patterns across the pieces someone wears most, such as
+          shape, fabric, colour and occasion, and use those patterns to shape the closet&apos;s suggestions. A broader
+          garment collection comes after that.
         </p>
       </section>
     </div>

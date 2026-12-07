@@ -10,6 +10,8 @@ export const metadata: Metadata = {
     "Survey-led market and behavioural research for higher-education clients, plus the published BritCham Vietnam education report (n = 1,611).",
 };
 
+const britchamFindingsUrl = "https://www.decisionlab.co/britcham-vietnam-education-market-report-key-findings";
+
 const projects = [
   {
     number: "01",
@@ -146,12 +148,36 @@ export default function DecisionLabPage() {
           <p className="eyebrow">Published work · November 2025</p>
           <h2 id="britcham-title">Vietnam education landscape 2025, for the British Chamber of Commerce Vietnam.</h2>
         </div>
-        <p className="case-lede">
-          The second edition of BritCham Vietnam&apos;s annual education survey, prepared by Decision Lab. It tracks how
-          parents and students plan education, why enrolment choices are changing, and how families feel about AI in
-          learning. I am one of the report&apos;s credited authors: my part was the report itself, turning the survey
-          results into findings, key takeaways, and implications for schools and universities.
-        </p>
+        <div className="britcham-layout">
+          <div>
+            <p className="case-lede">
+              The second edition of BritCham Vietnam&apos;s annual education survey, prepared by Decision Lab. It tracks
+              how parents and students plan education, why enrolment choices are changing, and how families feel about
+              AI in learning. I am one of the report&apos;s credited authors: my part was the report itself, turning the
+              survey results into findings, key takeaways, and implications for schools and universities.
+            </p>
+            <p className="britcham-highlights-label">Two findings Decision Lab has published</p>
+            <ul className="britcham-highlights">
+              <li>
+                <strong>Employability now leads degree choice.</strong> Postgraduate job opportunity (49%) and family
+                financial ability (47%) are the top two drivers, ahead of passion or personal strength.
+              </li>
+              <li>
+                <strong>Planning happens stage by stage.</strong> 42% of parents of high-schoolers only began planning
+                one stage before, at secondary level.
+              </li>
+            </ul>
+            <a className="britcham-link" href={britchamFindingsUrl} rel="noreferrer" target="_blank">
+              Key findings and report request on Decision Lab&apos;s site <span aria-hidden="true">↗</span>
+            </a>
+          </div>
+          <div className="report-cover" role="img" aria-label="Report title card: Vietnam education landscape 2025, British Chamber of Commerce Vietnam and Decision Lab, November 2025.">
+            <p className="report-cover-kicker">British Chamber of Commerce Vietnam × Decision Lab</p>
+            <p className="report-cover-title">Vietnam education landscape 2025</p>
+            <p className="report-cover-sub">Navigating pragmatic shifts, global aspirations, and AI adoption</p>
+            <p className="report-cover-date">November 2025 · Annual report, 2nd edition</p>
+          </div>
+        </div>
         <div className="case-at-a-glance britcham-stats" aria-label="BritCham report at a glance">
           <div>
             <p>Sample</p>

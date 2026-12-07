@@ -8,19 +8,22 @@ const supportingExperience = [
   {
     title: "UBC student programme",
     description:
-      "As Senior Collegia Advisor, I led a team of seven advisors supporting commuting students. It gave me practical experience of student context, team leadership, and programme delivery.",
+      "As Senior Collegia Advisor, I led seven advisors supporting commuting students. New operating guidelines halved programme delivery time, and participation rose 93% across 28 programmes serving 280 students.",
   },
   {
     title: "Trulioo",
-    description: "Learning and development work spanning learner needs, training content, adoption, and performance analysis.",
+    description:
+      "Learning and development co-op. I used employee performance data and 21 feedback surveys to prioritise content for a 240-module learning hub; course completion rose 181% and software adoption 75%.",
   },
   {
     title: "Association for Empowerment of Persons with Disabilities",
-    description: "Programme development and behavioural research connected to disability inclusion, livelihoods, and disaster preparedness.",
+    description:
+      "Behavioural research with 30 people with disabilities, applying ideas such as loss aversion, the intention–action gap and learned helplessness to disaster-risk communication and livelihood support. I also secured $4K+ across five funding proposals.",
   },
   {
     title: "University Canada West",
-    description: "Process improvement, case communication, and workflow design in academic-integrity operations.",
+    description:
+      "I redesigned academic-integrity audit and reporting workflows across 2,000+ cases, improving processing efficiency by 30% and tripling reporting throughput.",
   },
 ];
 
