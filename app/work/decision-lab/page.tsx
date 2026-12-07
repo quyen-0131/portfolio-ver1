@@ -7,7 +7,7 @@ import { getCaseStudy } from "@/content/case-studies";
 export const metadata: Metadata = {
   title: "Decision Lab",
   description:
-    "Survey-led market and behavioural research for higher-education clients, plus the published BritCham Vietnam education report (n = 1,611).",
+    "Survey-led market and behavioural research for higher-education clients, plus a co-authored nationwide education report for BritCham Vietnam.",
 };
 
 const britchamFindingsUrl = "https://www.decisionlab.co/britcham-vietnam-education-market-report-key-findings";
@@ -137,7 +137,7 @@ export default function DecisionLabPage() {
         </div>
         <div>
           <p>Methods and tools</p>
-          <strong>Online surveys (n ≈ 300 to 1,611), focus groups, in-depth interviews, desk research · R and Excel for cleaning and cross-tabs</strong>
+          <strong>Online surveys (n ≈ 300 per client study, plus a nationwide survey), focus groups, in-depth interviews, desk research · R and Excel for cleaning and cross-tabs</strong>
         </div>
       </section>
 
@@ -180,16 +180,16 @@ export default function DecisionLabPage() {
         </div>
         <div className="case-at-a-glance britcham-stats" aria-label="BritCham report at a glance">
           <div>
-            <p>Sample</p>
-            <strong>n = 1,611: 825 parents and 782 students</strong>
+            <p>Who</p>
+            <strong>Parents and students across Vietnam</strong>
           </div>
           <div>
-            <p>Coverage</p>
-            <strong>Six cities in Vietnam, online survey, fieldwork in August 2025</strong>
+            <p>Format</p>
+            <strong>A nationwide online survey, run every year</strong>
           </div>
           <div>
-            <p>Analysis</p>
-            <strong>Year-on-year comparison with 2024, significance testing at 95% confidence, and cuts by school level</strong>
+            <p>Focus</p>
+            <strong>Change since the 2024 edition in education planning, enrolment choices, and AI in learning</strong>
           </div>
         </div>
       </section>

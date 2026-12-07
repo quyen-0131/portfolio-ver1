@@ -16,7 +16,7 @@ const workAnalytics = [
     eyebrow: "Decision Lab · Published report",
     title: "Vietnam education landscape 2025",
     description:
-      "A national survey for BritCham Vietnam (n = 1,611 parents and students across six cities). Year-on-year comparison with 2024, significance testing at 95% confidence, and cuts by school level. I co-authored the report; Decision Lab has published its key findings.",
+      "A nationwide survey of parents and students for BritCham Vietnam, tracking change since the 2024 edition. I co-authored the report; Decision Lab has published its key findings.",
     href: "/work/decision-lab#britcham-title",
     cta: "Read about the report",
   },

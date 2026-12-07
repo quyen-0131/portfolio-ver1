@@ -22,7 +22,7 @@ export default function HomePage() {
             <p className="hp-hero-lede">
               Hello! My name is Quyen. I turn survey, interview, and market data into decisions people can act on. I
               have led research for higher-education clients at Decision Lab, co-authored a nationwide education report
-              (n = 1,611), and I am now studying data science and analytics at Singapore Management University.
+              for the British Chamber of Commerce Vietnam, and I am now studying data science and analytics at Singapore Management University.
             </p>
             <div className="hp-hero-actions">
               <Link className="hp-button" href="/work/decision-lab">

@@ -47,7 +47,7 @@ export const caseStudies: CaseStudy[] = [
     title: "Decision Lab",
     label: "Market and behavioural research · Higher education",
     teaser:
-      "Survey-led research for higher-education clients, and a co-authored national education report for BritCham Vietnam (n = 1,611).",
+      "Survey-led research for higher-education clients, and a co-authored nationwide education report for BritCham Vietnam.",
     summary:
       "Research for higher-education institutions deciding on messaging, recruitment, pricing, and new programmes, using surveys, focus groups, in-depth interviews, and desk research.",
     people: "Prospective students, parents, and employers, for higher-education clients.",
